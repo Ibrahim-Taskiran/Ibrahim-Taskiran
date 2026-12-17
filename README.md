@@ -1,4 +1,8 @@
-# Hi, I'm İbrahim 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=%C4%B0brahim%20Ta%C5%9Fk%C4%B1ran&fontSize=44&fontAlignY=36&desc=Software%20Engineering%20%C2%B7%20Local%20AI%20%C2%B7%20Indie%20Games&descAlignY=56&descSize=18" alt="İbrahim Taşkıran" width="100%">
+</p>
+
+### Hi, I'm İbrahim 👋
 
 3rd-year Software Engineering student at **Fırat University** (Elazığ, Türkiye).
 I build software that runs on your own machine: local-AI developer tools, desktop apps, mobile apps and indie games.
@@ -20,11 +24,18 @@ I build software that runs on your own machine: local-AI developer tools, deskto
 
 ## 🛠️ Tech I work with
 
-- **Languages:** Python, C#, Kotlin, TypeScript, JavaScript, Rust, GDScript
-- **AI / ML:** Ollama, Whisper, PyTorch, MediaPipe, OpenCV, llama.cpp
-- **Desktop & mobile:** Tauri, Electron, React, PySide6 / PyQt6, WinForms, Android
-- **Backend:** FastAPI, Firebase
-- **Game development:** Unity 6, Godot 4, Unreal Engine 5, Blender
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=py,cs,kotlin,ts,js,rust" alt="Python, C#, Kotlin, TypeScript, JavaScript, Rust">
+
+**AI / ML**<br>
+<img src="https://skillicons.dev/icons?i=pytorch,opencv" alt="PyTorch, OpenCV"><br>
+<sub>plus Ollama · Whisper · MediaPipe · llama.cpp</sub>
+
+**Desktop, mobile & backend**<br>
+<img src="https://skillicons.dev/icons?i=tauri,electron,react,qt,androidstudio,fastapi,firebase" alt="Tauri, Electron, React, Qt, Android, FastAPI, Firebase">
+
+**Game development**<br>
+<img src="https://skillicons.dev/icons?i=unity,godot,unreal,blender" alt="Unity, Godot, Unreal Engine, Blender">
 
 ## 🌱 Currently
 

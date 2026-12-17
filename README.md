@@ -41,6 +41,17 @@ I build software that runs on your own machine: local-AI developer tools, deskto
 **Game development**<br>
 <img src="https://skillicons.dev/icons?i=unity,godot,unreal,blender" alt="Unity, Godot, Unreal Engine, Blender">
 
+## 📈 GitHub activity
+
+<p align="center">
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg">
+      <img src="./profile/streak-light.svg" alt="GitHub contribution streak">
+    </picture>
+  </a>
+</p>
+
 ## 🌱 Currently
 
 - Building OpenChef with the team towards v0.1

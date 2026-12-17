@@ -12,7 +12,7 @@ I build software that runs on your own machine: local-AI developer tools, deskto
 | Project | What it does | Stack |
 |---|---|---|
 | [**OpenChef**](https://github.com/ugurboz/openchef) | Runs the Claude Code, Codex and Antigravity you already have as one team under a lead agent, "Chef", until the work is done. No API key or new subscription. *Team project, work in progress* | Rust |
-| [**DermAI**](https://github.com/Ibrahim-Taskiran/DermAI) | AI-assisted skin condition analysis from a photo: Android app, FastAPI backend and a PyTorch model. A decision-support tool, not a diagnosis | Kotlin · Python · PyTorch · FastAPI |
+| [**DermAI**](https://github.com/Ibrahim-Taskiran/DermAI) | AI-assisted skin condition analysis from a photo: Android app, FastAPI backend and an EfficientNet-B0 model trained on 12 skin conditions (86% validation accuracy). A decision-support tool, not a diagnosis. *Team project* | Kotlin · Python · PyTorch · FastAPI |
 | [**Scout Code Analysis**](https://github.com/Ibrahim-Taskiran/Scout_Code-Analysis) | Desktop app that scans your project with local AI (Ollama) for security, performance and architecture issues before you publish, with one-click auto-fix. Offline and free | Electron · React · Ollama |
 | [**Holoscobe**](https://github.com/Ibrahim-Taskiran/Holoscobe) | Control Windows 11 with hand gestures through your laptop's built-in camera: ten fingers, two monitors, eight modes, fully offline | Python · MediaPipe · OpenCV · PySide6 |
 
